@@ -1,6 +1,9 @@
 ## How to populate an HTML Drop Down list from the controller
-In this example You will be adding a new course. Each course will need an instructor
-In the home controller add the list of instructors to the model as an attribute. This is used
+
+#### Example: https://github.com/mhussainshah1/CloudinaryTransformation
+
+In this example You will be adding a new course. Each course will need an instructor.
+In the home controller, add the list of instructors to the model as an attribute. This is used
 to display the instructor name and id in the html select (drop down list).
 Then use a thymeleaf for loop to populate the instructors. Spring Boot will populate the instructor 
 field 
